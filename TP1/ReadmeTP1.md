@@ -32,3 +32,5 @@ Deux avantages :
 Deux inconvénients :
    Point unique de défaillance : si le serveur s'arrête, tous les clients sont privés de service.
 Trafic en clair : sans chiffrement (SSL/TLS), les requêtes et les données peuvent être lues sur le réseau avec un outil de capture comme tcpdump.
+
+	Binome : Maimouna War et Philomene Diop
